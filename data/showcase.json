@@ -1,0 +1,5 @@
+{
+  "_readme": "Featured cases for the online demo. Add Open Legal Data case ids to `cases`, then run `npm run showcase` locally (with Ollama running) to fill `summaries`. Commit this file; it is bundled into the site.",
+  "cases": [],
+  "summaries": {}
+}
