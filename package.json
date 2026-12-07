@@ -1,0 +1,33 @@
+{
+  "name": "german-case-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Token-free search and plain-language breakdowns of German court decisions (Open Legal Data + LibreTranslate + Ollama).",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:parser": "node --experimental-strip-types scripts/parser-selftest.ts",
+    "test:glossary": "node --experimental-strip-types scripts/glossary-selftest.ts",
+    "test": "npm run test:parser && npm run test:glossary",
+    "showcase": "node scripts/build-showcase.mjs"
+  },
+  "dependencies": {
+    "next": "^15.5.7",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
